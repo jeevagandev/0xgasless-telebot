@@ -1,0 +1,28 @@
+{
+  "name": "telebot",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run src/bot.ts",
+    "start": "bun run src/bot.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@0xgasless/agentkit": "^0.0.16",
+    "@0xgasless/smart-account": "^0.0.13",
+    "@langchain/core": "^0.3.72",
+    "@langchain/langgraph": "^0.4.7",
+    "@langchain/openai": "^0.6.9",
+    "dotenv": "^17.2.1",
+    "ethers": "^6.15.0",
+    "mongoose": "^8.18.0",
+    "telegraf": "^4.16.3",
+    "tslib": "^2.8.1"
+  }
+}
